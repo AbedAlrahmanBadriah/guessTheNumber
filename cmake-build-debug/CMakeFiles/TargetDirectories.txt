@@ -1,0 +1,3 @@
+/home/student/CLionProjects/guessTheNumber/cmake-build-debug/CMakeFiles/guessTheNumber.dir
+/home/student/CLionProjects/guessTheNumber/cmake-build-debug/CMakeFiles/edit_cache.dir
+/home/student/CLionProjects/guessTheNumber/cmake-build-debug/CMakeFiles/rebuild_cache.dir
