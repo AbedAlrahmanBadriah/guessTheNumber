@@ -1,6 +1,6 @@
 Guess the Number Server
 Author: Abdualrahman Badrieh
-ID: 322947227
+
 
 What does this program do?
 This program implements a multiplayer number guessing game using a TCP server with select() for handling multiple concurrent players.
